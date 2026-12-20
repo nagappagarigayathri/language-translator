@@ -1,0 +1,25 @@
+
+# Language Translator
+
+## Project Description
+Language Translator is a Python-based application that translates text from one language to another.
+
+## Features
+- Translate text into different languages.
+- Simple and user-friendly interface.
+- Easy to use.
+
+## Technologies Used
+- Python
+- Google Translator Library
+
+## Installation
+Install the required library:
+
+pip install googletrans==4.0.0-rc1
+
+## How to Run
+Run the Python program using VS Code.
+
+## Output
+The application displays the translated text.
